@@ -1,0 +1,14 @@
+<mvc:View controllerName="project2.controller.Signup" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+    <Page id="_IDGenPage1" title="Sign Up">
+        <content>
+            <VBox id="_IDGenVBox2" class="sapUiSmallMargin sapUiLargeMarginTop" alignItems="Center">
+                <Input id="signupUsernameInput" placeholder="Username"/>
+                <Input id="signupPasswordInput" type="Password" placeholder="Password"/>
+                <HBox id="_IDGenHBox1">
+                    <Button id="_IDGenButton2" text="Register" press="onRegisterPress"/>
+                    <Button id="_IDGenButton3" text="Back" press="onBackPress"/>
+                </HBox>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

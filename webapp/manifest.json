@@ -1,0 +1,130 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "project2",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.6",
+      "toolsId": "89bd6982-fef0-48d5-8a15-0bdaa5b54055"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.140.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "project2.i18n.i18n"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "myApp",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "async": true
+      },
+      "routes": [
+    {
+      "name": "default",
+      "pattern": "",
+      "target": "Login"
+    },
+    {
+      "name": "login",
+      "pattern": "login",
+      "target": "Login"
+    },
+    {
+      "name": "signup",
+      "pattern": "signup",
+      "target": "Signup"
+    },
+    {
+      "name": "home",
+      "pattern": "home",
+      "target": "Home"
+    },
+    {
+      "name": "Sales",
+      "pattern": "Sales",
+      "target": "Sales"
+    }
+  ],
+   "targets": {
+    "Login": {
+      "viewId": "Login",
+      "viewName": "project2.view.Login",
+      "viewType": "XML"
+    },
+    "Signup": {
+      "viewId": "Signup",
+      "viewName": "project2.view.Signup",
+      "viewType": "XML"
+    },
+    "Home": {
+      "viewId": "Home",
+      "viewName": "project2.view.Home",
+      "viewType": "XML"
+    },
+    "Sales": {
+      "viewId": "Sales",
+      "viewName": "project2.view.Sales",
+      "viewType": "XML"
+    }
+  }
+    },
+    "rootView": {
+      "viewName": "project2.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

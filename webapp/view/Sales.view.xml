@@ -1,0 +1,14 @@
+<mvc:View
+    controllerName="project2.controller.Sales"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="salesPage" title="Sales Department"
+          showNavButton="true"
+          navButtonPress="onBackPress">
+
+        <content>
+            <Text id="_IDGenText" text="Welcome to Sales Department" />
+        </content>
+    </Page>
+</mvc:View>
